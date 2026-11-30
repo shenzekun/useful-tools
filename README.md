@@ -73,6 +73,7 @@
   * [Excel to Markdown](https://exceltomd.com/excel-to-markdown) (浏览器本地将 XLSX、XLS、CSV 转成 Markdown 表格，无需上传文件)
   * [alltoall](https://www.alltoall.net/) (在线文件转换，支持 200 多种文件格式转换)
   * [URL工具](https://www.huatools.com/urlparam-format/)（URL解析，解析后可编辑参数并重新生成链接）
+  * [GoodwillImpairmentSheet](https://asc350.hanzilla.co) (浏览器本地运行的 FASB ASC 350 / IFRS IAS 36 商誉减值与 WACC/DCF 估值计算器，支持 IAS 36.55 税前折现率求解与审计分录导出，无需注册、零上传，另附 [MIT 开源零依赖 Node.js CLI](https://github.com/hanzili/asc350-ias36-goodwill-impairment-cli))
 
 ## 查询类🔎
 
