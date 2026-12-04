@@ -73,6 +73,7 @@
   * [Excel to Markdown](https://exceltomd.com/excel-to-markdown) (浏览器本地将 XLSX、XLS、CSV 转成 Markdown 表格，无需上传文件)
   * [alltoall](https://www.alltoall.net/) (在线文件转换，支持 200 多种文件格式转换)
   * [URL工具](https://www.huatools.com/urlparam-format/)（URL解析，解析后可编辑参数并重新生成链接）
+  * [FeeSlate](https://feeslate.com/) (26 款免费美区电商/支付/汽车拍卖费率计算器，支持 eBay、Etsy、Amazon FBA、Stripe、PayPal、Square、Copart/IAAI 等正算净到手与目标净额反推报价，附官方费率来源，纯浏览器免注册)
 
 ## 查询类🔎
 
