@@ -74,7 +74,7 @@
   * [alltoall](https://www.alltoall.net/) (在线文件转换，支持 200 多种文件格式转换)
   * [URL工具](https://www.huatools.com/urlparam-format/)（URL解析，解析后可编辑参数并重新生成链接）
 
-## 查询类🔎
+* [MyDailyToolbox](https://mydailytoolbox.blogspot.com/)(Free browser-based tools: PDF merge/split/rotate, image compressor, invoice generator, calculators. No sign-up, files never leave device.)## 查询类🔎
 
  * [devhints](https://devhints.io/) (常用速查表，快速查询各类框架和库的常用方法，很实用)
  * [印记中文](https://docschina.org/) (快速查询各类框架和周边库的中文文档)
