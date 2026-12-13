@@ -81,3 +81,4 @@
  * [Css Triggers](https://csstriggers.com/) (列出了哪些CSS属性在不同的渲染引擎中是否会触发重排或重绘)
  * [Security Headers](https://securityheaders.com/) (搜索网站是否有不安全的头部 header 设置，并会评分)
  * [devdocs](https://devdocs.io/) (各种编程语言 API 文档)
+ * [Vodka GTA 硬件检查器](https://vodkagta.com/#checker)（在浏览器里查询显卡架构、显存、CPU 指令集和操作系统是否满足 Vodka 兼容层要求，并查看相应的配置建议。免费，无需登录。）
