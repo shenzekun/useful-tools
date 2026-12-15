@@ -73,6 +73,7 @@
   * [Excel to Markdown](https://exceltomd.com/excel-to-markdown) (浏览器本地将 XLSX、XLS、CSV 转成 Markdown 表格，无需上传文件)
   * [alltoall](https://www.alltoall.net/) (在线文件转换，支持 200 多种文件格式转换)
   * [URL工具](https://www.huatools.com/urlparam-format/)（URL解析，解析后可编辑参数并重新生成链接）
+  * [Health Vietnam](https://healthvietnam.com/zh/tools) (41 款免费浏览器本地健康与临床计算器：WHO 亚太标准 BMI/TDEE、糖化血红蛋白 HbA1c、血脂/血压、CKD-EPI eGFR、FIB-4 等，纯前端本地计算不上传数据，免注册)
 
 ## 查询类🔎
 
