@@ -73,6 +73,7 @@
   * [Excel to Markdown](https://exceltomd.com/excel-to-markdown) (浏览器本地将 XLSX、XLS、CSV 转成 Markdown 表格，无需上传文件)
   * [alltoall](https://www.alltoall.net/) (在线文件转换，支持 200 多种文件格式转换)
   * [URL工具](https://www.huatools.com/urlparam-format/)（URL解析，解析后可编辑参数并重新生成链接）
+  * [Prefectures Tea Tools](https://www.prefecturestea.com/japanese-tea-tools) (13 个免费免登录的日本茶冲泡计时、抹茶比例、MAFF/MEXT/USDA 咖啡因估算与 21 天咖啡转抹茶计划等在线小工具，数据以 CC BY 4.0 开源)
 
 ## 查询类🔎
 
