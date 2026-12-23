@@ -22,6 +22,7 @@
   * [MarkMaker](http://emblemmatic.org/markmaker/#/) (在线 logo 随机生成工具)
   * [Removebg](https://www.remove.bg/) (在线移除背景工具，想改图片的背景可以用这个，证件照必备😀)
   * [SVGOMG](https://jakearchibald.github.io/svgomg/) (SVG图形压缩优化)
+  * [FreeCompressJPG](https://freecompressjpg.com/zh-cn) (把图片压到指定大小，如 50KB、100KB；也能批量压缩、改尺寸、HEIC/PNG/WebP 转 JPG。全部在浏览器本地处理，不上传，无需注册)
 
  ## 代码类⌨️
 
