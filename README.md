@@ -46,6 +46,7 @@
   * [epic-spinners](http://epic-spinners.epicmax.co/#/) (一个好看的css loading 代码库)
   * [Emogrifier](https://www.myintervals.com/emogrifier.php) (邮件模板必备工具-html转换成内联样式)
   * [NGINXConfig](https://www.digitalocean.com/community/tools/nginx)（生成 nginx 配置）
+  * [systemd Service File Generator](https://coldwa.st/systemd-service-generator)（生成 systemd .service 配置，检查相对路径、Shell 语法等常见错误）
 
 ## 效率类⚡️
   * [Comet](https://pplx.ai/szk726664828862)（浏览器登录对话，和ai交流，活动可以免费送一个月）
