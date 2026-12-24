@@ -73,6 +73,7 @@
   * [Excel to Markdown](https://exceltomd.com/excel-to-markdown) (浏览器本地将 XLSX、XLS、CSV 转成 Markdown 表格，无需上传文件)
   * [alltoall](https://www.alltoall.net/) (在线文件转换，支持 200 多种文件格式转换)
   * [URL工具](https://www.huatools.com/urlparam-format/)（URL解析，解析后可编辑参数并重新生成链接）
+  * [Zetrenoid](https://zetrenoid.com/) (13 个免费浏览器数据文件工具：CSV 清洗、校验、合并、拆分、查看，Excel 去重、分表、转 SQL，JSONL 转 CSV，Parquet 查看与转 CSV，SQLite 查看等，无需注册)
 
 ## 查询类🔎
 
