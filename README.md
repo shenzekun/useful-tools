@@ -16,6 +16,7 @@
   * [iconfont](http://www.iconfont.cn/plus) (阿里巴巴矢量图标库)
   * [Preloaders](https://icons8.com/preloaders/) | [LOADING.IO](https://loading.io/) (加载图，**有些是收费的**)
   * [Material icons](https://material.io/tools/icons/?style=baseline) (Material icons图标)
+  * [LobbyClip 双照片排版](https://www.lobbyclip.com/) (无需注册，免费预览双照片排版并下载 PNG；独立的视频生成功能付费)
   * [Iloveimg](https://www.iloveimg.com/zh-cn) (批量编辑图片的所有工具。包括压缩图片，剪裁图片，图片加水印，转化至jpg图片等等)
   * [pkgif](https://www.pkgif.net/) (任意GIF添加字幕)
   * [ImageCyborg](https://imagecyborg.com/) (一键下载当前网页的所有图片)
