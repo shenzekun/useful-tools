@@ -47,6 +47,11 @@
   * [Emogrifier](https://www.myintervals.com/emogrifier.php) (邮件模板必备工具-html转换成内联样式)
   * [NGINXConfig](https://www.digitalocean.com/community/tools/nginx)（生成 nginx 配置）
 
+## 跨境电商与财税合规类🧾
+
+  * [Amazon EU/UK VAT Invoice Auditor](https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg) | [官网](https://amazon-vat.metamirror.club/) | [Release v1.1.4](https://github.com/ldc861117/amazon-vat-auditor-site/releases/tag/v1.1.4) (浏览器本地批量导出并核验亚马逊欧英 VAT 发票、ECB/HMRC 官方汇率重算、红字退货原单关联及北爱尔兰温莎框架 `XI/GB` 分流审计，免费试用 + 零依赖 Python CLI)
+  * [Coupang 采购对账与税务合规助手](https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb) | [Release v1.3.2](https://github.com/ldc861117/coupang-reconciler-site/releases/tag/v1.3.2) (浏览器本地整理韩国 Coupang 采购与分离配送结算明细，支持卖家承担优惠券 `매출에누리` 扣除、跨年 `공급시기` 对齐及 `해외구매대행` 纯手续费净额核验，免费试用 + 零依赖 Python CLI)
+
 ## 效率类⚡️
   * [Comet](https://pplx.ai/szk726664828862)（浏览器登录对话，和ai交流，活动可以免费送一个月）
   * [墨刀](https://modao.cc/) (画原型图)
